@@ -1,0 +1,85 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 20px;
+            color: #333;
+            border-bottom: 2px solid #ccc;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .gallery {
+            margin-top: 30px;
+        }
+
+        .item {
+            display: inline-block;
+            margin: 20px;
+            padding: 10px;
+            background: white;
+            border: 1px solid #ccc;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .item:hover {
+            transform: scale(1.05);
+        }
+
+        img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border: 1px solid #999;
+        }
+
+        p {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #555;
+        }
+    </style>
+
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="gallery">
+
+    <div class="item">
+        <a href="{% static 'images/montain.images.jpg' %}" target="_blank">
+            <img src="{% static 'images/montain.images.jpg' %}">
+        </a>
+        <p>Nature</p>
+    </div>
+
+    <div class="item">
+        <a href="{% static 'images/city.images.jpg' %}" target="_blank">
+            <img src="{% static 'images/city.jpg' %}">
+        </a>
+        <p>City</p>
+    </div>
+
+    <div class="item">
+        <a href="{% static 'images/resume.jpg' %}" target="_blank">
+            <img src="{% static 'images/resume.images.jpg' %}">
+        </a>
+        <p>Beach</p>
+    </div>
+
+</div>
+
+</body>
+</html>
